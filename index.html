@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>cd . <div class=""></div></title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Sorting Algorithm Visualizer</h1>
+
+  <!-- User Input -->
+  <input 
+    type="text" 
+    id="userInput" 
+    placeholder="Enter numbers (e.g. 5,3,8,1)" 
+  >
+
+  <br><br>
+
+  <!-- Controls -->
+  <div class="controls">
+    <button onclick="generateArray()">Generate Array</button>
+    <button onclick="bubbleSort()">Bubble Sort</button>
+    <button onclick="selectionSort()">Selection Sort</button>
+    <button onclick="insertionSort()">Insertion Sort</button>
+    <button onclick="quickSortStart()">Quick Sort</button>
+    <button onclick="mergeSortStart()">Merge Sort</button>
+  </div>
+
+  <!-- Visualization Area -->
+  <div id="array"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
